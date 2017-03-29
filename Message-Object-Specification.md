@@ -2,7 +2,7 @@ Message Objects are JSON objects with predefined members that are used in a requ
 
 For example, a client can send a message object to request a certain resource from the server. Then the server accepts the request and returns a response message object.
 
-Message objects are never sent in it's raw form. First, it is wrapped in a **Package**, which is then encrypted to become an **Encrypted Package**. The encrypted package is what is actually being sent between server and client in the SSL-encrypted WebSocket connected.
+Message objects are never sent in it's raw form. First, it is wrapped in a package, which is then encrypted to become an encrypted package. The encrypted package is what is actually being sent between server and client in the SSL-encrypted WebSocket connection.
 
 Here is an example:
 
