@@ -25,7 +25,7 @@ Message Objects are designed to function in a request/reply system.
 E.g. Client sends request message object to download a certain resource. Server accepts the request and returns a reply message object.
 
 ## Members of the Message Object
-* **string** `"cmd"` ***(Required)*** <br>
+* **string `"cmd"` (Required)** <br>
 Defines the command being sent between client/server.
 E.g. `"new_key"`: Regards server/client agreement for a new key used for encrypting Packages.
 
