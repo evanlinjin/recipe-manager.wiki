@@ -39,3 +39,8 @@ E.g. Client sends request message object to download a certain resource. Server 
   - **`"ts"` int** - Represents the timestamp in which the request is sent.
 
 * **`"meta"` object** <br>
+
+
+| Member   | Data Type | Description |
+| -------- | --------- | ----------- |
+| `"cmd"`  | string    |             |
