@@ -46,5 +46,5 @@ E.g. Client sends request message object to download a certain resource. Server 
 | `"cmd"`  | string     | Required.   | Defines the command being sent between client/server. |
 | `"data"` | any type   | Optional.   | Represents the data in question. |
 | `"typ"`  | integer    | Required.   | Represents the type of message.
-* `0` for request.
-* `1` for response. |
+  * `0` for request.
+  * `1` for response. |
