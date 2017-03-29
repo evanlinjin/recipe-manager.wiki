@@ -35,7 +35,7 @@ Represents the data in question. Can be any type. Does not need to be defined if
 E.g. List of objects when responding to a `"sync"` request.
 
 * **`typ` [int] (required)** <br>
-Represents the type of Message Object (whether it is a request or response).
+...Represents the type of Message Object (whether it is a request or ...response).
 ..* Value of `0` represents a request.
 ..* Value of `1` represents a response.
 
