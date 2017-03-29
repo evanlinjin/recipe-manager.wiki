@@ -4,7 +4,7 @@ For example, a client can send a message object to request a certain resource fr
 
 Message objects are never sent in it's raw form. First, it is wrapped in a package, which is then encrypted to become an encrypted package. The encrypted package is what is actually being sent between server and client in the SSL-encrypted WebSocket connection.
 
-Here is an example:
+Here is a message object:
 
 ```json
 {
