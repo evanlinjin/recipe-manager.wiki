@@ -1,2 +1,2 @@
 # Specifications
-[[Specifications for Markdown]]
+[[Specifications for Message]]
