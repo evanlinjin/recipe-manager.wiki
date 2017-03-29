@@ -1,2 +1,2 @@
 # Specifications
-[[Specifications for Message]]
+[[Message Object Specification]]
