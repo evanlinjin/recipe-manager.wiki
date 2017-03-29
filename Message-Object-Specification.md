@@ -41,6 +41,8 @@ E.g. Client sends request message object to download a certain resource. Server 
 * **`"meta"` object** <br>
 
 
-| Member   | Data Type | Description |
-| -------- | --------- | ----------- |
-| `"cmd"`  | string    |             |
+| Member   | Value Type | Requirement | Description |
+| -------- | ---------- | ----------- | ----------- |
+| `"cmd"`  | string     | Required.   | Defines the command being sent between client/server. |
+| `"data"` | any type   | Optional.   | Represents the data in question. |
+| `"typ"`  | integer    | Required.   | Represents the type of message. <br>`0` for request. <br>`1` for response. |
