@@ -46,5 +46,5 @@ E.g. Client sends request message object to download a certain resource. Server 
 | `"cmd"`  | string     | Required.   | Defines the command being sent between client/server. |
 | `"data"` | any type   | Optional.   | Represents the data in question. |
 | `"typ"`  | integer    | Required.   | Represents the type of message.<br> - `0` for request.<br> - `1` for response. |
-| `"req"`  | object     | For responses only. | Provides metadata of the request in which the response is coming from. Fields:<br> - `"id"` (int) - Represents identifier of the request.<br> - `"ts"` (int) - Represents the timespace in which the request is sent. |
-| `"meta"` | object | | |
+| `"req"`  | object     | For responses only. | Provides metadata of the request in which the response is coming from.<br>Fields:<br> - `"id"` (int) - Request identifier.<br> - `"ts"` (int) - Request timestamp. |
+| `"meta"` | object     | Required.   | Provides meta information. |
