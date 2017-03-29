@@ -36,7 +36,7 @@ E.g. List of objects when responding to a `"sync"` request.
 
 * **`typ` [int] (required)** <br>
 Represents the type of Message Object (whether it is a request or response).
- * Value of `0` represents a request.
- * Value of `1` represents a response.
+..* Value of `0` represents a request.
+..* Value of `1` represents a response.
 
 * **`req` [object] (requred if `"typ": 1`)** <br>
