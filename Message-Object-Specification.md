@@ -26,7 +26,8 @@ E.g. Client sends request message object to download a certain resource. Server 
 
 ## Members of the Message Object
 
-* **`"cmd"` string (required)** <br>
+* **`"cmd"` string** <br>
+***Required***
 Defines the command being sent between client/server.
 E.g. `"new_key"`: Regards server/client agreement for a new key used for encrypting Packages.
 
