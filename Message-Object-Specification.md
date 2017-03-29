@@ -37,6 +37,9 @@ Here is a message object:
 
 Identifiers (`"id"`) are incremented integers that identify a unique message. Messages sent from the server always have negative identifiers, while messages sent from clients always have even identifiers. This is to avoid having the same identifier for different messages.
 
+* Negative identifiers (serverside) starts at `-1`, and decrements in single steps.
+* Positive identifiers (clientside) starts at `1`, and increments in single steps.
+
 ### Details Regarding Timestamps
 
 Timestamps (`"ts"`) are in epoch format and represents the time the message in question is sent.
