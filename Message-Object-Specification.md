@@ -1,6 +1,8 @@
-> A **Message Object** is wrapped in a **Package**, which is then encrypted to become an **Encrypted Package**.
+Message Objects are JSON objects used to hold, send and request data between server and client.
 
-Message Objects are JSON objects used to hold, send and request data between server and client. Message Objects have pre-defined members.
+A **Message Object** is wrapped in a **Package**, which is then encrypted to become an **Encrypted Package**.
+
+Message Objects have pre-defined members.
 
 Here is an example:
 
@@ -34,6 +36,11 @@ E.g. Client sends request message object to download a certain resource. Server 
 | `"req"`  | object     | For responses. | Provides metadata of the request in which the response is coming from.<br><br>Fields:<br> - `"id"` (int) - Request identifier.<br> - `"ts"` (int) - Request timestamp. |
 | `"meta"` | object     | Required.      | Provides meta information.<br><br>Fields:<br> - `"id"` (int) - Identifier.<br> - `"ts"` (int) - Timestamp. |
 
-Timestamps are in epoch format and represents the time the message in question is sent.
+
+### Details Regarding Identifiers
 
 Identifiers (`"id"`) are incremented integers that identify a unique message. Messages sent from the server always have negative identifiers, while messages sent from clients always have even identifiers. This is to avoid having the same identifier for different messages.
+
+### Details Regarding Timestamps
+
+Timestamps (`"ts"`) are in epoch format and represents the time the message in question is sent.
