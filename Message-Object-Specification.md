@@ -26,18 +26,24 @@ E.g. Client sends request message object to download a certain resource. Server 
 
 ## Members of the Message Object
 
-* **`"cmd"` required** <br>
-***(string)*** Defines the command being sent between client/server.
-E.g. `"new_key"`: Regards server/client agreement for a new key used for encrypting Packages.
+* **`"cmd"` string** <br>
+Defines the command being sent between client/server.
+E.g. `"new_key"`: Regards server/client agreement for a new key used for encrypting packages.
 
 * **`"data"` any** <br>
-Represents the data in question. Can be any type. Can be left out if not needed.
-E.g. List of objects when responding to a `"sync"` Request.
+Represents the data in question. Can be any type and left out if not needed.
+E.g. List of objects when responding to a `"sync"` request.
 
 * **`"typ"` int** <br>
-Represents the type of Message Object (whether it is a Request or Response).
-  - `0` represents a Request.
-  - `1` represents a Response.
+Represents the type of message (whether it is a request or response).
+  - `0` represents a request.
+  - `1` represents a response.
 
 * **`"req"` object** <br>
-For Response Message Objects only.
+Provides metadata of the request in which the response is coming from. For responses only. Field include:
+  - **`"id"` int ** <br>
+  Represents the identifier of the request.
+  - **`"ts"` int ** <br>
+  Represents the timestamp in which the request is sent.
+
+* **`"meta"` object** <br>
