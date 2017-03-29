@@ -26,25 +26,10 @@ E.g. Client sends request message object to download a certain resource. Server 
 
 ## Members of the Message Object
 
-* **`"cmd"` (string)** - Defines the command being sent between client/server.
-
-* **`"data"` (any type)** - Represents the data in question. Can be any type and left out if not needed. <br>
-
-* **`"typ"` int** - Represents the type of message (whether it is a request or response).
-  - `0` represents a request.
-  - `1` represents a response.
-
-* **`"req"` object** - Provides metadata of the request in which the response is coming from. For responses only. Fields include:
-  - **`"id"` int** - Represents the identifier of the request.
-  - **`"ts"` int** - Represents the timestamp in which the request is sent.
-
-* **`"meta"` object** <br>
-
-
-| Member   | Value Type | Requirement | Description |
-| -------- | ---------- | ----------- | ----------- |
-| `"cmd"`  | string     | Required.   | Defines the command being sent between client/server. |
-| `"data"` | any type   | Optional.   | Represents the data in question. |
-| `"typ"`  | integer    | Required.   | Represents the type of message.<br> - `0` for request.<br> - `1` for response. |
-| `"req"`  | object     | For responses only. | Provides metadata of the request in which the response is coming from.<br>Fields:<br> - `"id"` (int) - Request identifier.<br> - `"ts"` (int) - Request timestamp. |
-| `"meta"` | object     | Required.   | Provides meta information. |
+| Member   | Value Type | Requirement    | Description |
+| -------- | ---------- | -------------- | ----------- |
+| `"cmd"`  | string     | Required.      | Defines the command being sent between client/server. |
+| `"data"` | any type   | Optional.      | Represents the data in question. |
+| `"typ"`  | integer    | Required.      | Represents the type of message.<br> - `0` for request.<br> - `1` for response. |
+| `"req"`  | object     | For responses. | Provides metadata of the request in which the response is coming from.<br><br>Fields:<br> - `"id"` (int) - Request identifier.<br> - `"ts"` (int) - Request timestamp. |
+| `"meta"` | object     | Required.      | Provides meta information.<br><br>Fields:<br> - `"id"` (int) - Identifier.<br> - `"ts"` (int) - Timestamp. |
