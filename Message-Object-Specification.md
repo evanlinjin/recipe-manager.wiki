@@ -1,6 +1,6 @@
-A **Message Object** is wrapped in a **Package**, which is then encrypted to become an **Encrypted Package**. Message Objects are used to hold, send and request data between server and client.
+A **Message Object** is wrapped in a **Package**, which is then encrypted to become an **Encrypted Package**.
 
-Message Objects are JSON objects with strictly defined members.
+Message Objects are JSON objects used to hold, send and request data between server and client. Message Objects have pre-defined members.
 
 Here is an example:
 
@@ -19,3 +19,7 @@ Here is an example:
     }
 }
 ```
+
+Message Objects are designed to function in a request/reply system.
+
+E.g. Client sends request message object to download a certain resource. Server accepts the request and returns a reply message object.
