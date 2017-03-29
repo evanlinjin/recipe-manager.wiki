@@ -23,3 +23,6 @@ Here is an example:
 Message Objects are designed to function in a request/reply system.
 
 E.g. Client sends request message object to download a certain resource. Server accepts the request and returns a reply message object.
+
+## Members of the Message Object
+* `cmd` [*string*] Defines the command being sent between client/server. E.g. 
