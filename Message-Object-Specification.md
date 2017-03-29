@@ -40,10 +40,8 @@ Represents the type of message (whether it is a request or response).
   - `1` represents a response.
 
 * **`"req"` object** <br>
-Provides metadata of the request in which the response is coming from. For responses only. Field include:
-  - **`"id"` int** <br>
-  Represents the identifier of the request.
-  - **`"ts"` int** <br>
-  Represents the timestamp in which the request is sent.
+Provides metadata of the request in which the response is coming from. For responses only. Fields include:
+  - **`"id"` int** : Represents the identifier of the request.
+  - **`"ts"` int** : Represents the timestamp in which the request is sent.
 
 * **`"meta"` object** <br>
