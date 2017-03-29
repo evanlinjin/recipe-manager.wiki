@@ -1,1 +1,2 @@
-List of specifications for the project.
+# Specifications
+[[Specifications for Markdown]]
