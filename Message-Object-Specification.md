@@ -27,16 +27,18 @@ E.g. Client sends request message object to download a certain resource. Server 
 ## Members of the Message Object
 
 * **`"cmd"` string** <br>
-REQUIRED : Defines the command being sent between client/server.
+  - REQUIREMENT: required.
+  - DESCRIPTION: Defines the command being sent between client/server.
 E.g. `"new_key"`: Regards server/client agreement for a new key used for encrypting Packages.
 
-* **`"data"` any type (optional)** <br>
-Represents the data in question. Can be any type. Does not need to be defined if no data is defined for the request/response.
-E.g. List of objects when responding to a `"sync"` request.
+* **`"data"` any** <br>
+Represents the data in question. Can be any type. Can be left out if not needed.
+E.g. List of objects when responding to a `"sync"` Request.
 
-* **`"typ"` int (required)** <br>
-Represents the type of Message Object (whether it is a request or response).
-  - Value of `0` represents a request.
-  - Value of `1` represents a response.
+* **`"typ"` int** <br>
+Represents the type of Message Object (whether it is a Request or Response).
+  - `0` represents a Request.
+  - `1` represents a Response.
 
-* **`"req"` object (requred if `"typ": 1`)** <br>
+* **`"req"` object** <br>
+For Response Message Objects only.
