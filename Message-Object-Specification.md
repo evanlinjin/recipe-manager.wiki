@@ -26,10 +26,14 @@ E.g. Client sends request message object to download a certain resource. Server 
 
 ## Members of the Message Object
 
-| Member   | Value Type | Requirement    | Description |
+| Member   | Value      | Requirement    | Description |
 | -------- | ---------- | -------------- | ----------- |
 | `"cmd"`  | string     | Required.      | Defines the command being sent between client/server. |
 | `"data"` | any type   | Optional.      | Represents the data in question. |
 | `"typ"`  | integer    | Required.      | Represents the type of message.<br> - `0` for request.<br> - `1` for response. |
 | `"req"`  | object     | For responses. | Provides metadata of the request in which the response is coming from.<br><br>Fields:<br> - `"id"` (int) - Request identifier.<br> - `"ts"` (int) - Request timestamp. |
 | `"meta"` | object     | Required.      | Provides meta information.<br><br>Fields:<br> - `"id"` (int) - Identifier.<br> - `"ts"` (int) - Timestamp. |
+
+Timestamps are in epoch format and represents the time the message in question is sent.
+
+Identifiers (`"id"`) are incremented integers that identify a unique message. Messages sent from the server always have negative identifiers, while messages sent from clients always have even identifiers. This is to avoid having the same identifier for different messages.
